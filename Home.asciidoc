@@ -1,12 +1,20 @@
-Welcome to the error wiki!
+:toc:
+:toc-placement!:
+toc::[]
 
-## Error constants
+== Error constants
 * http://php.net/manual/en/errorfunc.constants.php
 * E_USER_ERROR
 * E_USER_WARNING
 * E_USER_NOTICE
 
-## exception
+== error_reporting inside php.ini with bitwise
+```
+E_ALL & ~E_NOTICE
+```
+* http://php.net/manual/en/language.operators.bitwise.php
+
+== exception
 http://php.net/manual/en/spl.exceptions.php
    * Chinese
       * http://asika.windspeaker.co/post/3503-php-exceptions
