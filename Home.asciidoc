@@ -15,6 +15,6 @@ E_ALL & ~E_NOTICE
 * http://php.net/manual/en/language.operators.bitwise.php
 
 == exception
-http://php.net/manual/en/spl.exceptions.php
-   * Chinese
-      * http://asika.windspeaker.co/post/3503-php-exceptions
+* http://php.net/manual/en/spl.exceptions.php
+* Chinese
+** http://asika.windspeaker.co/post/3503-php-exceptions
